@@ -3,3 +3,4 @@
 Java + Maven project built by Jenkins.
 
 Build locally: `mvn clean install`
+Jenkins poll test
